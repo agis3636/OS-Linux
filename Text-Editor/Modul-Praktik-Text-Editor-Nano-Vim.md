@@ -1,9 +1,6 @@
-# MODUL PRAKTIK LINUX
-## Text Editor Terminal: GNU Nano dan Vim
+# Text Editor
 
-**Tujuan:** Mahasiswa mampu membuat, membuka, mengubah, mencari, menyalin, menyimpan, dan menutup file teks melalui terminal Ubuntu.
-
-### 1. Pengenalan
+## 1. Text Editor digunakan?
 Text editor digunakan untuk membuat atau mengubah file teks, termasuk file konfigurasi Linux. **Nano** bersifat langsung-ketik: tombol yang ditekan menjadi teks, sedangkan shortcut memakai Ctrl/Alt. **Vim** bersifat *modal*: fungsi tombol berubah sesuai mode. Nano cocok untuk mulai mengedit; Vim menyediakan navigasi dan penyuntingan berbasis perintah yang efisien.
 
 | Editor | Karakteristik | Cara mulai mengetik |
@@ -11,7 +8,7 @@ Text editor digunakan untuk membuat atau mengubah file teks, termasuk file konfi
 | Nano | Modeless; langsung mengetik | Langsung ketik teks |
 | Vim | Modal; memiliki beberapa mode | Tekan `i` untuk Insert mode |
 
-### 2. Persiapan dan instalasi
+## 2. Persiapan dan instalasi
 Buka Terminal, lalu jalankan satu per satu:
 
 ```bash
@@ -24,7 +21,7 @@ pwd
 
 **Keterangan:** `apt update` memperbarui indeks paket; `apt install` memasang Nano dan Vim; `mkdir -p` membuat folder latihan jika belum ada; `cd` berpindah ke folder tersebut; `pwd` memastikan lokasi kerja. Latihan dilakukan di folder Home agar tidak mengubah konfigurasi sistem.
 
-### 3. Praktik GNU Nano
+## 3. Praktik GNU Nano
 
 **A. Membuat dan menyimpan file**
 
@@ -84,7 +81,13 @@ Simpan dan keluar dengan urutan berikut:
 4. Jawab prompt: `Y` untuk mengganti kemunculan ini, `N` untuk melewati, `A` untuk mengganti semua kemunculan, atau `Ctrl + C` untuk membatalkan sesi penggantian.
 5. Simpan dengan `Ctrl + O`, `Enter`, lalu keluar dengan `Ctrl + X`.
 
-### 4. Praktik Vim
+
+---
+---
+---
+
+
+## 4. Praktik Vim
 
 **A. Membuka, mengetik, menyimpan, dan keluar**
 
