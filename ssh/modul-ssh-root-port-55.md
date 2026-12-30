@@ -1,7 +1,6 @@
-# Modul: Mengaktifkan Remote SSH untuk Root dan Mengganti Port 22 ke Port 55
+# Mengaktifkan Remote SSH untuk Root dan Mengganti Port 22 ke Port 55
 
-**Sistem:** Ubuntu Server  
-**Hasil yang dituju:** akun `root` dapat diakses melalui SSH pada port `55`, sedangkan SSH pada port `22` tidak lagi menerima koneksi.
+---
 
 ## 1. Tujuan
 
@@ -10,6 +9,12 @@
 3. Mengizinkan autentikasi password dan SSH key.
 4. Mengubah port SSH dari `22` menjadi `55`.
 5. Memastikan port `22` tidak lagi digunakan oleh SSH.
+
+
+**Sistem:** Ubuntu Server  
+**Akun `root` dapat diakses melalui SSH pada port `55`, sedangkan SSH pada port `22` tidak lagi menerima koneksi.**
+
+---
 
 ## 2. Periksa status password root
 
